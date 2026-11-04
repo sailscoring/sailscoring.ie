@@ -175,10 +175,10 @@ const groups: Group[] = [
       {
         id: "add-races-bulk",
         title: "A season of races in one go",
-        body: "Add races one at a time, or generate a whole weekly or fortnightly run from a single dialog — pick the first date, say how many, and check the previewed dates before anything is created. Postpone, rename, or slot in a re-sail later without disturbing the scoring.",
+        body: "Add races one at a time, or generate a whole weekly or fortnightly run — or a regatta's consecutive days — from a single dialog: pick the first date, say how many races each day and how many days, and check the previewed race days before anything is created. Postpone, rename, or slot in a re-sail later without disturbing the scoring.",
         shot: {
           src: "/screenshots/features/add-races-bulk.webp",
-          alt: "The add-multiple-races dialog with its date preview",
+          alt: "The add-multiple-races dialog previewing four Sundays of three races each",
         },
       },
       {
