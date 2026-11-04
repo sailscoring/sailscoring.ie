@@ -182,6 +182,16 @@ const groups: Group[] = [
         },
       },
       {
+        id: "schedule-import",
+        title: "The club's calendar, imported",
+        body: "Already have the season in a spreadsheet? Import it: one row per race with its date, and each fleet's gun in a column of its own — a blank where a fleet sits a race out, ASAP where the gun is set on the day. Every race and its starts are previewed before anything is created, and any row that can't be read is named rather than guessed at.",
+        note: OPTIONAL_NOTE,
+        shot: {
+          src: "/screenshots/features/schedule-import.webp",
+          alt: "The schedule import preview, listing each race with its starts",
+        },
+      },
+      {
         id: "race-management",
         title: "The race, on the record",
         body: "Record what a race was sailed in — wind range and direction, the course, the tide — and who ran it, using World Sailing's race-management roles. Officials' names are never published unless you explicitly say so.",
