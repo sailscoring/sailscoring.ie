@@ -425,6 +425,16 @@ const groups: Group[] = [
         },
       },
       {
+        id: "count-best-discards",
+        title: "Count the best races",
+        body: "Offshore and championship SIs often say how many races count — the best five results — rather than how many are dropped. Enter that one number and every fleet discards the rest of the races it sailed, so the rule stays right when the organiser adds a race the schedule didn't have. Sailwave files that count the best N come across with the rule set.",
+        note: OPTIONAL_NOTE,
+        shot: {
+          src: "/screenshots/features/count-best-discards.webp",
+          alt: "A count-the-best-races discard rule with its readback for the series' races",
+        },
+      },
+      {
         id: "a53-scoring",
         title: "Penalties sized to the turnout",
         body: "Clubs with variable attendance score DNF and OCS on the boats that came to the start, not the season's whole entry — RRS A5.3, one choice. A club whose instructions score DNC that way too says so in its scoring codes.",
