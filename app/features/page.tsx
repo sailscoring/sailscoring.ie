@@ -212,6 +212,16 @@ const groups: Group[] = [
         },
       },
       {
+        id: "race-by-race-fleets",
+        title: "Two-handed one race, crewed the next",
+        body: "Some divisions are joined race by race: a boat sails one race two-handed and the next fully crewed, or moves class mid-season when its new certificate crosses a band. Take a boat out of a fleet for one race, or put it in one, and its single finish scores in every fleet it raced in — no second competitor record to keep in step with the first.",
+        note: OPTIONAL_NOTE,
+        shot: {
+          src: "/screenshots/features/race-by-race-fleets.webp",
+          alt: "A race's fleets: one boat's second fleet unticked for the race",
+        },
+      },
+      {
         id: "follow-on-series",
         title: "Roll into the next series",
         body: "When Spring Series 1 ends and Series 2 begins, create the follow-on in one step: same settings, fleets, and competitors, with each boat's handicap carried forward from where the last series left it.",
