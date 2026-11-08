@@ -435,6 +435,16 @@ const groups: Group[] = [
         },
       },
       {
+        id: "high-point-scoring",
+        title: "High-point scoring",
+        body: "Some clubs score a long series high point: a boat scores for the boats she beats, a race she misses scores nothing, and the highest total wins. Choose boats beaten — with HalSail's extra point for coming to the start if your club uses it — or CHIPS3, ISORA's formula, where a win is worth much the same whatever the turnout. Each race is scored from the boats in it, and its published table says so: the fleet size and the weighting behind every score.",
+        note: ON_REQUEST_NOTE,
+        shot: {
+          src: "/screenshots/features/high-point-scoring.webp",
+          alt: "The Scoring card set to high point, with what a race scores at different fleet sizes",
+        },
+      },
+      {
         id: "a53-scoring",
         title: "Penalties sized to the turnout",
         body: "Clubs with variable attendance score DNF and OCS on the boats that came to the start, not the season's whole entry — RRS A5.3, one choice. A club whose instructions score DNC that way too says so in its scoring codes.",
