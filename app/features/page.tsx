@@ -511,6 +511,16 @@ const groups: Group[] = [
         },
       },
       {
+        id: "irc-secondary-certificates",
+        title: "Primary or secondary, race by race",
+        body: "Where boats declare their IRC certificate before each race — offshore or inshore, crewed or two-handed — keep both on the boat and tick who declared what. Each race scores on the certificate declared for it, and a re-issued secondary reaches every race that used it, with no numbers to retype.",
+        note: OPTIONAL_NOTE,
+        shot: {
+          src: "/screenshots/features/irc-secondary-certificates.webp",
+          alt: "A race's ratings: one boat declared on its secondary certificate",
+        },
+      },
+      {
         id: "update-handicaps-echo",
         title: "ECHO, from Irish Sailing",
         body: "The Irish progressive handicap comes from its authority: pull each boat's ECHO straight from the national Irish Sailing list, previewed the same way. Portsmouth Yardstick numbers come per class from the bundled RYA list, with guide-only numbers flagged.",
