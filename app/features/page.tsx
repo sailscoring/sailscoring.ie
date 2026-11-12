@@ -789,6 +789,16 @@ const groups: Group[] = [
         },
       },
       {
+        id: "race-time-to-win",
+        title: "How far off the pace",
+        body: "Offshore results traditionally print more than a corrected time. Turn on Time to win, how much less elapsed time each boat needed to tie the winner; Rating to win, the rating that would have tied it; and Speed over the course. They are the BCE, BCR and speed columns Sailwave scorers already know, worked out for every handicap race table, including a boat sent round fewer laps.",
+        note: OPTIONAL_NOTE,
+        shot: {
+          src: "/screenshots/features/race-time-to-win.webp",
+          alt: "An IRC race table with Time to win, Rating to win and Speed columns after Delta",
+        },
+      },
+      {
         id: "flexible-publishing",
         title: "Events of every shape",
         body: "Several series can publish into one event folder — the cruisers and the one-designs of the same regatta, each publishing independently. And a one-race trophy publishes as just the race table, not a one-column standings page pretending to be a series.",
