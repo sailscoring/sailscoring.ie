@@ -7,8 +7,8 @@ import { foundingSponsors } from "@/lib/sponsors";
  * placement that distinguishes the two tiers (governance D5). Burgee Sponsors
  * are recognised on `/supporters`.
  *
- * Sized to read as deliberate with a single sponsor: one framed chip rather
- * than a logo wall with a lot of empty space beside it.
+ * Sized to read as deliberate with only a few sponsors: a framed chip each
+ * rather than a logo wall with a lot of empty space beside it.
  */
 export default function SupportedBy() {
   if (foundingSponsors.length === 0) return null;

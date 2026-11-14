@@ -160,9 +160,10 @@ export default function About() {
           <a href="/supporters" className="text-link">
             Founding Sponsor
           </a>
-          , covering a share of what the service costs to run. Worth stating
-          plainly rather than leaving to be discovered: the founder is a member
-          of the club that funds it. Sponsorship buys recognition and a working
+          , and Royal Cork Yacht Club its second, each covering a share of
+          what the service costs to run. Worth stating plainly rather than
+          leaving to be discovered: the founder is a member of one of the
+          clubs that funds it. Sponsorship buys recognition and a working
           relationship — a voice in what gets built next, alongside every other
           club&apos;s. It does not buy private features, and it has no bearing
           on how a race is scored.

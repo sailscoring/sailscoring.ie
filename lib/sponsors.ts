@@ -51,6 +51,16 @@ export const SPONSORS: readonly Sponsor[] = [
       "Ireland's largest sailing club, and the first to back Sail Scoring.",
     since: 2026,
   },
+  {
+    id: "royal-cork-yc",
+    tier: "founding",
+    name: "Royal Cork Yacht Club",
+    logoUrl: "https://logos.sailscoring.ie/royal-cork-yc.svg",
+    href: "https://www.royalcork.com",
+    description:
+      "The world's oldest yacht club, founded in 1720, and the second to back Sail Scoring.",
+    since: 2026,
+  },
 ];
 
 export const foundingSponsors = SPONSORS.filter((s) => s.tier === "founding");

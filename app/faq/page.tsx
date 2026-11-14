@@ -37,9 +37,9 @@ export default function FAQ() {
           project — cover the modest cost of running the service, so scorers and
           competitors never see a bill.{" "}
           <a href="/supporters" className="text-link">
-            Howth Yacht Club
+            Howth Yacht Club and Royal Cork Yacht Club
           </a>{" "}
-          is the first Founding Sponsor. Individuals can use it free too. It is
+          are the first two Founding Sponsors. Individuals can use it free too. It is
           generally available to Irish clubs and classes recognised by Irish
           Sailing; outside Ireland, individuals are encouraged to trial the
           software using a personal workspace and send feedback.
