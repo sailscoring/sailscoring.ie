@@ -122,6 +122,64 @@ export default function FAQ() {
           and it will help shape what gets built next.
         </p>
 
+        <h2>What support is there, especially during a major regatta?</h2>
+
+        <p>
+          Today, direct and quick: questions go straight to the person who
+          builds Sail Scoring, by{" "}
+          <a href="/contact" className="text-link">
+            email
+          </a>
+          , and a scorer mid-regatta — say, with a protest committee decision
+          that doesn&apos;t fit neatly — gets an answer quickly. That commitment
+          is for the long term.
+        </p>
+
+        <p>
+          But no project should depend on one person being reachable, so support
+          is being built not to:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Less need for it:</strong> the software aims to be intuitive
+            enough, and the built-in help thorough enough, that most questions
+            answer themselves. The awkward cases protest committees create —
+            redress by average or stated points, codes the sailing instructions
+            define or score differently — are handled directly rather than with
+            workarounds.
+          </li>
+          <li>
+            <strong>Nothing is a mystery:</strong> the source code is public, so
+            every question about how a result was calculated can ultimately be
+            answered by reading it. Anyone can point an AI tool at the{" "}
+            <a
+              href="https://github.com/sailscoring/sailscoring"
+              className="text-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              code on GitHub
+            </a>{" "}
+            and ask — and in time that may be built into the app&apos;s help.
+          </li>
+          <li>
+            <strong>A community:</strong> as more people use and develop Sail
+            Scoring, the plan is a discussion space where scorers and
+            contributors can help each other in real time, regattas included.
+          </li>
+          <li>
+            <strong>Experts for the biggest events:</strong> in time, a pool of
+            people who know the software well enough to be engaged to support the
+            largest events on the calendar.
+          </li>
+        </ul>
+
+        <p>
+          All of this grows with adoption — and much faster if Sail Scoring
+          succeeds beyond Ireland too.
+        </p>
+
         <h2>Can more than one person from our club score at the same time?</h2>
 
         <p>
