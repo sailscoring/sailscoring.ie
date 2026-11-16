@@ -823,6 +823,15 @@ const groups: Group[] = [
         },
       },
       {
+        id: "series-sponsors",
+        title: "Credit where it's due",
+        body: "Name a series' sponsors under the title of every published page — \"Sponsored by\" with their logos, linked to their websites — and whoever gave the trophy on a line of their own. A recurring series keeps its name when its sponsor changes, and archived results keep the names a club took care to print.",
+        shot: {
+          src: "/screenshots/features/series-sponsors.webp",
+          alt: "A published results page with sponsors' logos and the trophy donor under the title",
+        },
+      },
+      {
         id: "logo-library",
         title: "Branding without the file hunt",
         body: "A shared workspace library of venue, club, class, and sponsor logos — plus a built-in set of official marks — with workspace defaults, so published pages come out branded without anyone hunting for image files. Update a logo once and every page using it follows.",
