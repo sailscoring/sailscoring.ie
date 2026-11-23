@@ -888,6 +888,16 @@ const groups: Group[] = [
         },
       },
       {
+        id: "spreadsheet-export",
+        title: "Your results, in a spreadsheet",
+        body: "Export any series to an Excel workbook and work on it however you like: pivot tables, charts, a handicap committee's review, the club's own trophy sheet. Every competitor and rating, every finish as entered, and every result as scored — place, points, discards, the rating applied, elapsed and corrected times — one row per boat per race. Times are real spreadsheet times, so they add up.",
+        note: OPTIONAL_NOTE,
+        shot: {
+          src: "/screenshots/features/spreadsheet-export.webp",
+          alt: "The exported workbook's Results sheet: one row per boat per race with ratings, times, points and discards",
+        },
+      },
+      {
         id: "series-actions",
         title: "A series is a file, when you need one",
         body: "Save any series as a single .sailscoring file — competitors, races, results, and its full version history — to back it up, email it, or move it between workspaces. Re-importing recognises the series and updates it, warning if the two copies have diverged.",
