@@ -195,6 +195,58 @@ export default function Home() {
 
       <hr className="section-rule" />
 
+      {/* Published results — the live directory in the app */}
+      <section
+        style={{
+          maxWidth: 1100,
+          margin: "0 auto",
+          padding: "72px 24px",
+        }}
+      >
+        <div className="anim-fade-up">
+          <p className="eyebrow">Published results</p>
+          <h2
+            style={{
+              fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)",
+              fontWeight: 700,
+              letterSpacing: "-0.03em",
+              lineHeight: 1.15,
+              marginBottom: 12,
+            }}
+          >
+            See the results clubs publish.
+          </h2>
+          <p
+            style={{
+              fontSize: 15,
+              lineHeight: 1.65,
+              color: "#3a3a3a",
+              maxWidth: "56ch",
+              marginBottom: 24,
+            }}
+          >
+            Clubs and class associations publish their results with Sail
+            Scoring, from this week&rsquo;s league racing to archives going
+            back to 2004. Every page is public, and works on a phone.
+          </p>
+          <a
+            href="https://app.sailscoring.ie/p"
+            style={{
+              fontSize: 15,
+              fontWeight: 500,
+              color: "var(--navy)",
+              textDecoration: "none",
+              borderBottom: "1px solid var(--navy)",
+              paddingBottom: 1,
+            }}
+          >
+            Browse published results →
+          </a>
+        </div>
+      </section>
+
+      <hr className="section-rule" />
+
       {/* Final CTA */}
       <section
         style={{

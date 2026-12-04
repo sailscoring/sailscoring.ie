@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 const links = [
+  { label: "Published results", href: "https://app.sailscoring.ie/p" },
   { label: "About", href: "/about" },
   { label: "Supporters", href: "/supporters" },
   { label: "FAQ", href: "/faq" },
@@ -51,9 +52,15 @@ export default function Footer() {
           {links.map((link, i) => (
             <span key={link.href} style={{ display: "contents" }}>
               {i > 0 && <span aria-hidden>·</span>}
-              <Link href={link.href} className="footer-link">
-                {link.label}
-              </Link>
+              {link.href.startsWith("http") ? (
+                <a href={link.href} className="footer-link">
+                  {link.label}
+                </a>
+              ) : (
+                <Link href={link.href} className="footer-link">
+                  {link.label}
+                </Link>
+              )}
             </span>
           ))}
         </div>
