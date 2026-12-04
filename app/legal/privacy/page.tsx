@@ -19,7 +19,7 @@ export default function Privacy() {
         <h1>Privacy Policy</h1>
 
         <p style={{ color: "var(--muted)", fontSize: 14 }}>
-          Last updated: 1 November 2026
+          Last updated: 4 December 2026
         </p>
 
         <p>
@@ -76,6 +76,13 @@ export default function Privacy() {
         </p>
 
         <p>
+          Published results pages are public, and open to search engines and
+          to AI assistants that read the web, so they can be found the same way
+          results posted on a club&apos;s own website can. Nothing unpublished
+          is ever public.
+        </p>
+
+        <p>
           Where a workspace enables it, recurring competitors can be linked
           into a single persistent profile, so that a sailor&apos;s results
           across different series sit together rather than scattered across
@@ -83,7 +90,8 @@ export default function Privacy() {
           public per-competitor timeline and a searchable index of competitors
           by name and sail number. These views draw only on results the
           workspace has already published — nothing unpublished appears in
-          them. The workspace owner decides whether to enable this and what to
+          them — and they are kept out of search engines: anyone with the link
+          can open them, but they are not offered to search. The workspace owner decides whether to enable this and what to
           publish.
         </p>
 

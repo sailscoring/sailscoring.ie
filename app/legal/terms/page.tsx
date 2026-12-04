@@ -19,7 +19,7 @@ export default function Terms() {
         <h1>Terms of Service</h1>
 
         <p style={{ color: "var(--muted)", fontSize: 14 }}>
-          Last updated: 26 August 2026
+          Last updated: 4 December 2026
         </p>
 
         <p>
@@ -128,14 +128,27 @@ export default function Terms() {
             .
           </li>
           <li>
-            Scrape, crawl, or otherwise systematically extract data beyond
-            normal use of the application.
+            Scrape, crawl, or otherwise systematically extract data from the
+            signed-in application beyond normal use. Published results are
+            different; see below.
           </li>
           <li>
             Interfere with the service for other users, or attempt to gain
             unauthorised access to accounts, workspaces, or infrastructure.
           </li>
         </ul>
+
+        <p>
+          Published results are public. The results pages under{" "}
+          <a href="https://app.sailscoring.ie/p" className="text-link">
+            app.sailscoring.ie/p
+          </a>
+          , the data files published with them, and the published results API
+          may be read by anyone, by hand or by program, including search
+          engines and AI assistants, as long as the reading does not interfere
+          with the service for others. When you reuse published results,
+          please credit the club, class or event that published them.
+        </p>
 
         <p>
           We may suspend or terminate accounts that breach these rules,
